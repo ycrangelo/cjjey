@@ -7,9 +7,9 @@ import { useState } from 'react'
 const letter = `My love,\n\nI made this little website just for you. Every flower, every color, and every little detail was chosen with you in mind. I just want to remind you how special you are to me and how grateful I am to have you in my life.\n\nYou make my ordinary days feel extraordinary. No matter how many times I tell you that I love you, I hope you never get tired of hearing it.\n\nYou are my favorite person, my happiness, and someone I will always choose.\n\nI love you, always. ♡`
 
 const memories = [
-  { src: '/memory-one.png', alt: 'A couple walking hand in hand through a garden', caption: 'Somewhere in our little world' },
-  { src: '/memory-two.png', alt: 'A couple sharing a laugh at an outdoor cafe', caption: 'The kind of day I keep' },
-  { src: '/memory-three.png', alt: 'Two hands held together in the sunlight', caption: 'Right where I belong' },
+  { src: '/cjey.jpg', alt: 'A couple walking hand in hand through a garden', caption: 'Somewhere in our little world' },
+  { src: '/cjeyy.jpg', alt: 'A couple sharing a laugh at an outdoor cafe', caption: 'The kind of day I keep' },
+  { src: '/cjeyyy.jpg', alt: 'Two hands held together in the sunlight', caption: 'Right where I belong' },
 ]
 
 function HeartMark({ className = '' }: { className?: string }) {
