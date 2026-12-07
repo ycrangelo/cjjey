@@ -99,7 +99,7 @@ function OpeningScene({ onOpen, reducedMotion, isOpening }: { onOpen: () => void
       <motion.button className="envelope-button" onClick={onOpen} disabled={isOpening} whileHover={reducedMotion ? undefined : { y: -5 }} whileTap={reducedMotion ? undefined : { scale: 0.98 }} aria-label="Open your letter">
         <span className={`envelope-scene${isOpening ? ' is-opening' : ''}`} aria-hidden="true">
           <span className="envelope-glow" />
-          <span className="letter-peek"><span>for my love</span><HeartMark className="letter-heart" /></span>
+          <span className="letter-peek"><span>for my Baby</span><HeartMark className="letter-heart" /></span>
           <span className="envelope-body"><span className="envelope-fold" /><span className="seal"><HeartMark /></span></span>
         </span>
         <span className="open-label">Open your letter <HeartMark className="button-heart" /></span>
