@@ -4,7 +4,30 @@ import Image from 'next/image'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { useState } from 'react'
 
-const letter = `My love,\n\nI made this little website just for you. Every flower, every color, and every little detail was chosen with you in mind. I just want to remind you how special you are to me and how grateful I am to have you in my life.\n\nYou make my ordinary days feel extraordinary. No matter how many times I tell you that I love you, I hope you never get tired of hearing it.\n\nYou are my favorite person, my happiness, and someone I will always choose.\n\nI love you, always. ♡`
+const letter = `To My Baby ❤️
+
+My sweetest baby,
+
+If I could give you one thing in this world, it would be the ability to see yourself through my eyes, even just for a moment, so you could finally understand how precious, beautiful, and special you truly are to me.
+
+You're more than just my girlfriend. You're my happiness, my comfort, my safe place, and my favorite person. You're the one I want to share every little moment with, whether it's the happiest or hardest days of my life. Even when everything feels heavy, just knowing that I have you makes everything a little easier.
+
+I know I'm not perfect, and I know there will be times when I make mistakes or fall short of what you deserve. But I hope you never, ever doubt how much I love you. I promise to keep choosing you, understanding you, supporting you, and loving you, even on the days when things aren't easy. I don't promise to be perfect, but I promise to always try my best for us.
+
+I want to be there for your smiles, your tears, your dreams, and even your silliest little moments. I want to celebrate every achievement, no matter how big or small, comfort you whenever you're tired, hold you when things get overwhelming, and remind you every single day that you don't have to face life alone. As long as I'm here, you'll always have someone who will listen, understand, and stand by your side.
+
+Baby, thank you for coming into my life. Thank you for making my world brighter just by being in it. Thank you for being yourself and for giving me a kind of happiness I never knew I needed. I don't need a perfect love story because, with you, even the simplest moments become something beautiful. Having you in my life is already more than I could ever ask for.
+
+And if I were given the chance to choose all over again, in every lifetime, in every universe, and in every possible version of this world, I would still choose you. I would still find my way to you, fall in love with you, and make you my favorite person all over again.
+
+I love you more than words could ever explain, my baby. Not just today, but tomorrow, in all the days that follow, and for as long as life allows me to love you.
+
+Today, tomorrow, and always. ♡
+
+Forever yours,
+
+Your loving boyfriend,
+Cj POGI ❤️`;
 
 const memories = [
   { src: '/cjey.jpg', alt: 'A couple walking hand in hand through a garden', caption: 'Somewhere in our little world' },
